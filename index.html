@@ -44,6 +44,256 @@
   <div class="wrap">
     <h2 class="section-title">Projects</h2>
 
+        <!-- Project 5 : Tooth Fairy Fighter (three-box layout) -->
+    <div class="project">
+      <h3 class="project-title">Tooth Fairy Fighter</h3>
+      <p class="project-subtitle">
+        Skills: Unreal Engine, C++, Blueprints, enemy AI, Blender (modeling &amp; animation), skeletal rigging &amp; animation
+      </p>
+      <div class="project-layout project-one">
+        <div class="project-photo landscape" style="background-image:url('images/tffgraph.png');"></div>
+        <div class="project-box">
+          <h4>The Task</h4>
+          <p>Tooth Fairy Fighter is a 3D dungeon crawler I'm building in Unreal Engine. Most of the source is
+             written in C++, with some features implemented through Unreal's Blueprint system. It's earlier in
+             development, but I have big plans for it and I'm adding content constantly.</p>
+        </div>
+        <div class="project-photo landscape">
+          <video
+            class="phone-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="images/tffattack.png"
+          >
+      <source src="images/tffvideo.mp4" type="video/mp4"/>
+      <!-- Fallback text -->
+      Your browser does not support the video tag.
+    </video>
+
+        </div>
+        <div class="project-box">
+          <h4>The Process</h4>
+          <p>I pushed further into 3D modeling in Blender and got deep into animation for the first time,
+             building animations in both Blender and Unreal. Setting up usable skeletal structures was rough at
+             the start, but I improved quickly. I also built the enemy AI from the ground up, getting it
+             to the point where enemies attack, move, strafe, block, and run in a way that feels natural and
+             alive.</p>
+        </div>
+        <div class="project-photo landscape" style="background-image:url('images/tffblender.png');"></div>
+        <div class="project-box">
+          <h4>The Results</h4>
+          <p>This project has become my main focus for combat feel and enemy design. Building believable
+             AI behavior and managing animation pipelines across two tools has made me a much more capable
+             gameplay and systems developer, and there is a lot more coming.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 6 : HDR Internship (row layout) -->
+    <div class="project">
+      <h3 class="project-title">Software Developer Intern @ HDR</h3>
+      <p class="project-subtitle">
+        Skills: Blazor, .NET, full-stack development, Snowflake data agents, CRUD &amp; admin tooling, Agile, Jira, SonarQube, BrowserStack, Octopus Deploy, Terraform, Azure, GitHub Actions CI
+      </p>
+
+      <div class="project-two">
+        <div class="row row-hero">
+          <div class="project-box">
+            <h4>The Task</h4>
+            <p>HDR is an AEC firm, but I worked on a small team that builds internal apps and tools spanning
+               corporate, business, and engineering use. As a full-stack developer I spent most of my time
+               building Blazor apps in .NET alongside a few full-time developers, a designer, another software
+               intern, and two data science interns.</p>
+          </div>
+          <div class="project-photo landscape" style="background-image:url('images/hdrlogo.png');"></div>
+        </div>
+
+        <div class="row row-gallery">
+          <div class="project-box">
+            <h4>The Process</h4>
+            <p>My main project was ChatHDR, an internal chatbot that lets employees ask natural-language
+               questions about anything company-related, from intellectual property restrictions to PTO policy
+               to specific role duties and backgrounds. I partnered with the data team to build an agent on
+               Snowflake that parses through hundreds of documents to surface relevant answers, and I
+               implemented CRUD functionality and admin controls so designated data owners could manage that
+               data easily. I used GitHub Copilot heavily day to day, which taught me how to build quickly with
+               AI while still planning intentionally to avoid code bloat and meet security, scalability, and
+               design requirements to HDR's software standards.</p>
+          </div>
+          <div class="photo-gallery">
+            <div class="project-photo landscape" style="background-image:url('images/hdrnet.png');"></div>
+            <div class="project-photo landscape" style="background-image:url('images/hdrblazor.png');"></div>
+          </div>
+        </div>
+
+        <div class="row row-outro">
+          <div class="project-box">
+            <h4>The Results</h4>
+            <p>Beyond the code, I learned what it takes to contribute on a larger software team. We ran Agile
+               and tracked work in Jira, kept quality high with SonarQube and BrowserStack, and shipped through
+               a real deployment process built on Octopus Deploy, Terraform, Azure, and CI pipelines via GitHub
+               Actions. It gave me a grounded sense of how professional software actually gets planned,
+               reviewed, and released.</p>
+          </div>
+          <div class="project-photo landscape" style="background-image:url('images/hdrsnowflake.png');"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4 : Exploding Kauffman (row layout) -->
+    <div class="project">
+      <h3 class="project-title">Exploding Kauffman</h3>
+      <p class="project-subtitle">
+        Skills: React, TypeScript, MERN stack, REST APIs, WebSockets (Socket.IO), system &amp; folder architecture, team collaboration
+      </p>
+      <p class="project-links">
+        <a class="btn" href="https://github.com/aaronwohleb/exploding-raikes" target="_blank" rel="noopener">View on GitHub</a>
+      </p>
+
+      <div class="project-two">
+        <div class="row row-hero">
+          <div class="project-box">
+            <h4>The Task</h4>
+            <p>Exploding Kauffman is a real-time multiplayer card game built on the MERN stack as a React app
+               in TypeScript. It follows the rules of Exploding Kittens but is themed entirely around friends
+               and faculty from my college. I built it with a group of four other students and took the lead on
+               designing the whole system and folder architecture, my first time owning that for an entire
+               web app.</p>
+          </div>
+          <div class="project-photo landscape" style="background-image:url('images/explodingwaitingroom.png');"></div>
+        </div>
+
+        <div class="row row-gallery">
+          <div class="project-box">
+            <h4>The Process</h4>
+            <p>The app uses a client and server architecture, so I learned a lot about combining REST APIs with
+               WebSockets (Socket.IO) and when each one is the right tool for a fast, seamless experience. The
+               most demanding part was the layered interactions, such as a player using an attack card, choosing a
+               target, and then another player throwing down a Nope to nullify the whole play. Coordinating that
+               live between the active player, the server, and the entire lobby, while making sure no hidden
+               information leaks to players who should not see it and everyone still gets a fair, responsive
+               chance to react, was the problem I am most proud of solving.</p>
+          </div>
+          <div class="photo-gallery">
+            <div class="project-photo landscape" style="background-image:url('images/explodingattack.png');"></div>
+            <div class="project-photo landscape" style="background-image:url('images/explodingfavor.png');"></div>
+          </div>
+        </div>
+
+        <div class="row row-outro">
+          <div class="project-box">
+            <h4>The Results</h4>
+            <p>Working with a team taught me how to split responsibilities and hold a real standard for pull
+               requests in our GitHub repository. I did full-stack development across the project and came away
+               far more confident architecting a complete app, reasoning about real-time state, and keeping
+               reaction-based gameplay feeling fast and fair.</p>
+          </div>
+          <div class="project-photo landscape" style="background-image:url('images/explodingexplosion.png');"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 : Slick Salesman (three-box layout) -->
+    <div class="project">
+      <h3 class="project-title">Slick Salesman</h3>
+      <p class="project-subtitle">
+        Skills: Unity, C#, physics optimization, Blender (3D modeling &amp; texturing), sound design &amp; original soundtrack
+      </p>
+      <p class="project-links">
+        <a class="btn" href="https://awmadethis.itch.io/slick-salesman" target="_blank" rel="noopener">Play on itch.io</a>
+      </p>
+      <div class="project-layout project-one">
+        <div class="project-photo landscape" style="background-image:url('images/slicktitle.png');"></div>
+        <div class="project-box">
+          <h4>The Task</h4>
+          <p>Slick Salesman is an endless-runner high-score game I built in Unity for the BigMode game jam.
+             You slide down a neighborhood trying to make as much money as possible, maneuvering into the
+             front doors of houses, nailing short quicktime events for speed and cash, and dodging every
+             obstacle in your path. The money you earn buys upgrades that let you make even more.</p>
+        </div>
+        <div class="project-photo landscape" style="background-image:url('images/slickgameplay.png');"></div>
+        <div class="project-box">
+          <h4>The Process</h4>
+          <p>The game leans heavily on high-velocity physics collisions, so a large part of the work was
+             optimization, keeping the simulation stable and fast even when the player is flying downhill at
+             high speed. I also handled the art side end to end, modeling and texturing the world in Blender,
+             and produced the sound design and original soundtrack myself.</p>
+        </div>
+        <div class="project-photo landscape" style="background-image:url('images/slickupgrades.png');"></div>
+        <div class="project-box">
+          <h4>The Results</h4>
+          <p>Building Slick Salesman under jam constraints pushed me to make decisions quickly and ship a
+             complete, playable loop. I came out of it much stronger in physics performance tuning, 3D asset
+             creation, and audio production, with a finished game people can pick up and compete for a
+             high score on.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+  <h3 class="project-title">Mobile Game (Unity) — “Flower With a Stick”</h3>
+  <p class="project-subtitle">
+    Skills: C#, Unity, 2D art & animation, gameplay design, user testing, MVP scope management
+  </p>
+
+  <div class="project-two">
+    <!-- Row 1: TEXT + 1 BIG PHONE -->
+    <div class="row row-hero">
+      <div class="project-box">
+        <h4>The Task</h4>
+        <p>Independently, I designed and developed a 2D arcade-style mobile game in Unity using C#. 
+            The objective was to create an engaging, polished experience where players control a plant fighting off waves of bugs, 
+            while learning the full development pipeline for mobile gaming.</p>
+      </div>
+
+  <div class="phone phone--xl">
+    <video
+      class="phone-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="images/gamescreen.png"
+    >
+      <source src="images/finalgameplayclip.mp4" type="video/mp4"/>
+      <!-- Fallback text -->
+      Your browser does not support the video tag.
+    </video>
+  </div>
+    </div>
+
+    <!-- Row 2: TEXT + 3 PHONES (gallery) -->
+    <div class="row row-gallery">
+      <div class="project-box">
+        <h4>The Process</h4>
+        <p>I created sprites, animations, and gameplay mechanics while integrating user feedback to refine the player experience. Initially,
+             I used a virtual joystick system that felt intuitive to me but proved frustrating for others during testing. Accepting this feedback, 
+             I rebuilt the control system from scratch, ultimately designing a swipe-based mechanic inspired by popular games like Fruit Ninja and Subway Surfers. 
+            I also scaled back scope by focusing on delivering a minimum viable product (MVP), rather than chasing dozens of levels, enemies, and cosmetics that could have led to burnout.</p>
+      </div>
+
+      <div class="phone-gallery">
+        <div class="phone" style="background-image:url('images/boxscreen.png');"></div>
+        <div class="phone" style="background-image:url('images/customizescreen.png');"></div>
+        <div class="phone" style="background-image:url('images/homescreen.png');"></div>
+      </div>
+    </div>
+
+    <!-- Row 3: TEXT + 1 LARGE PHONE -->
+    <div class="row row-outro">
+      <div class="project-box">
+        <h4>The Results</h4>
+        <p>The game is near completion and scheduled for release soon. Through this project, I strengthened my skills in C#, Unity, 
+            and game design while learning valuable lessons in scope management, user-centered design, and iterative development.
+             The experience demonstrated my ability to accept feedback, pivot strategically, and deliver a product that balances creativity with playability.</p>
+      </div>
+      <div class="phone phone--lg" style="background-image:url('images/gamescreen.png');"></div>
+    </div>
+  </div>
+</div>
+
     <!-- Project 1 -->
     <div class="project">
       <h3 class="project-title">APPA Website Rebuild</h3>
@@ -109,67 +359,15 @@
         <div class="project-photo portrait" style="background-image:url('images/homescreen.png');"></div>
       </div>
     </div> -->
-    <div class="project">
-  <h3 class="project-title">Mobile Game (Unity) — “Flower With a Stick”</h3>
-  <p class="project-subtitle">
-    Skills: C#, Unity, 2D art & animation, gameplay design, user testing, MVP scope management
-  </p>
+    
 
-  <div class="project-two">
-    <!-- Row 1: TEXT + 1 BIG PHONE -->
-    <div class="row row-hero">
-      <div class="project-box">
-        <h4>The Task</h4>
-        <p>Independently, I designed and developed a 2D arcade-style mobile game in Unity using C#. 
-            The objective was to create an engaging, polished experience where players control a plant fighting off waves of bugs, 
-            while learning the full development pipeline for mobile gaming.</p>
-      </div>
+    
 
-  <div class="phone phone--xl">
-    <video
-      class="phone-video"
-      autoplay
-      muted
-      loop
-      playsinline
-      poster="images/gamescreen.png"
-    >
-      <source src="images/finalgameplayclip.mp4" type="video/mp4"/>
-      <!-- Fallback text -->
-      Your browser does not support the video tag.
-    </video>
-  </div>
-    </div>
+    
 
-    <!-- Row 2: TEXT + 3 PHONES (gallery) -->
-    <div class="row row-gallery">
-      <div class="project-box">
-        <h4>The Process</h4>
-        <p>I created sprites, animations, and gameplay mechanics while integrating user feedback to refine the player experience. Initially,
-             I used a virtual joystick system that felt intuitive to me but proved frustrating for others during testing. Accepting this feedback, 
-             I rebuilt the control system from scratch, ultimately designing a swipe-based mechanic inspired by popular games like Fruit Ninja and Subway Surfers. 
-            I also scaled back scope by focusing on delivering a minimum viable product (MVP), rather than chasing dozens of levels, enemies, and cosmetics that could have led to burnout.</p>
-      </div>
 
-      <div class="phone-gallery">
-        <div class="phone" style="background-image:url('images/boxscreen.png');"></div>
-        <div class="phone" style="background-image:url('images/customizescreen.png');"></div>
-        <div class="phone" style="background-image:url('images/homescreen.png');"></div>
-      </div>
-    </div>
 
-    <!-- Row 3: TEXT + 1 LARGE PHONE -->
-    <div class="row row-outro">
-      <div class="project-box">
-        <h4>The Results</h4>
-        <p>The game is near completion and scheduled for release soon. Through this project, I strengthened my skills in C#, Unity, 
-            and game design while learning valuable lessons in scope management, user-centered design, and iterative development.
-             The experience demonstrated my ability to accept feedback, pivot strategically, and deliver a product that balances creativity with playability.</p>
-      </div>
-      <div class="phone phone--lg" style="background-image:url('images/gamescreen.png');"></div>
-    </div>
-  </div>
-</div>
+    
   </div>
 </section>
 
@@ -192,7 +390,11 @@
         <h3>Experience</h3>
         <ul class="resume-list">
           <li>
-            <strong>Website Development/Data Intern @ APPA</strong> 2025 – Present<br>
+            <strong>Software Developer Intern @ HDR</strong> 2026<br>
+            Full-stack Blazor/.NET development on internal tools, including the ChatHDR chatbot backed by a Snowflake data agent. Worked in an Agile team using Jira, SonarQube, Octopus Deploy, Terraform, Azure, and GitHub Actions CI.
+          </li>
+          <li>
+            <strong>Website Development/Data Intern @ APPA</strong> 2025<br>
             Developed skills in HTML, UX and UI design, and data management.
           </li>
           <li>
@@ -206,8 +408,8 @@
         <h3>Education</h3>
         <ul class="resume-list">
           <li>
-            <strong>Computer Engineering (Major), Business (Minor)</strong><br>
-            Jeffrey S. Raikes School of Computer Science and Management — Sophomore
+            <strong>Computer Engineering (Major), Business, Mathematics &amp; Robotics Engineering (Minors)</strong><br>
+            Jeffrey S. Raikes School of Computer Science and Management, Junior
           </li>
         </ul>
 
@@ -217,7 +419,17 @@
           <li>Java</li>
           <li>Figma</li>
           <li>C#</li>
+          <li>C++</li>
           <li>Unity</li>
+          <li>Unreal Engine</li>
+          <li>Blender</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>Node/MERN</li>
+          <li>Socket.IO</li>
+          <li>Blazor/.NET</li>
+          <li>Azure</li>
+          <li>Terraform</li>
           <li>SQL</li>
           <li>Python</li>
           <li>UX/UI</li>

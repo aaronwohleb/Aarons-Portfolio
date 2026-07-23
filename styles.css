@@ -165,6 +165,9 @@ a:hover{ text-decoration: underline; }
   color: var(--muted);
   font-weight: 600;
 }
+.project-links {
+  margin: -0.6rem 0 1.6rem 0;
+}
 /* Shared styles */
 .project-layout {
   position: relative;
@@ -267,6 +270,7 @@ a:hover{ text-decoration: underline; }
 /* Row 1: big hero phone */
 .project-two .row-hero .project-box { grid-column: 3 / 7; }
 .project-two .row-hero .phone       { grid-column: 7 / 13; }
+.project-two .row-hero .project-photo { grid-column: 7 / 13; }
 
 /* Row 2: text + 3-up gallery */
 .project-two .row-gallery .project-box { grid-column: 1 / 5; }
@@ -276,10 +280,17 @@ a:hover{ text-decoration: underline; }
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
+.project-two .row-gallery .photo-gallery {
+  grid-column: 5 / 13;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
 
 /* Row 3: text + large supporting phone */
 .project-two .row-outro .project-box { grid-column: 3 / 7; }
 .project-two .row-outro .phone       { grid-column: 7 / 13; }
+.project-two .row-outro .project-photo { grid-column: 7 / 13; }
 
 /* ---- Phone mockups (portrait, iPhone 12 ratio) ---- */
 .phone,
