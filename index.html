@@ -454,12 +454,11 @@
           </div>
         </div>
 
-        <form class="contact-form" action="https://formsubmit.co/aaronwohleb@gmail.com" method="POST">
+        <form class="contact-form" id="contact-form">
         <!-- Hidden settings -->
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_subject" value="New portfolio message!">
         <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://aaronwohleb.github.io/thankyou.html">
 
         <label>
           <span>Name</span>
@@ -475,7 +474,11 @@
         </label>
 
         <button class="btn" type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
+
+      <!-- Toast notification -->
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
     </div>
   </div>
   </section>
@@ -497,6 +500,49 @@
 
     // Year in footer
     document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Contact form: submit via AJAX so we never navigate to a separate thank-you page
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(message, isError) {
+      toast.textContent = message;
+      toast.classList.toggle('toast--error', !!isError);
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 5000);
+    }
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      formStatus.textContent = 'Sending…';
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/aaronwohleb@gmail.com', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(contactForm)
+        });
+
+        if (res.ok) {
+          contactForm.reset();
+          formStatus.textContent = '';
+          showToast("Thanks! Your message was sent — I'll get back to you soon.", false);
+        } else {
+          formStatus.textContent = '';
+          showToast('Something went wrong. Please email me directly at aaronwohleb@gmail.com.', true);
+        }
+      } catch (err) {
+        formStatus.textContent = '';
+        showToast('Something went wrong. Please email me directly at aaronwohleb@gmail.com.', true);
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
   </script>
 </body>
 

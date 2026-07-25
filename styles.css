@@ -479,6 +479,39 @@ a:hover{ text-decoration: underline; }
   .contact-grid{ grid-template-columns: 1fr; }
 }
 
+/* ====== Contact form status / toast ====== */
+.form-status{
+  min-height: 1.2em;
+  font-size: .9rem;
+  color: var(--muted);
+  margin: 0;
+}
+.toast{
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translate(-50%, 20px);
+  background: var(--text);
+  color: #fff;
+  padding: .85rem 1.2rem;
+  border-radius: .6rem;
+  box-shadow: 0 12px 30px rgba(0,0,0,.2);
+  font-weight: 600;
+  font-size: .95rem;
+  max-width: min(90vw, 420px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+  z-index: 100;
+}
+.toast.show{
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.toast.toast--error{
+  background: #b3261e;
+}
+
 /* ====== Footer ====== */
 .site-footer{
   border-top: 1px solid var(--line);
